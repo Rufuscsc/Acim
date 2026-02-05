@@ -40,7 +40,6 @@ const Navbar =()=>{
                 </button>
             </div>
             </div>
-            {/* 6. OVERLAY (CLICKS TO CLOSE) */}
             {isOpen && (
                 <div 
                     className="fixed inset-0 bg-black/20 z-30 md:hidden" 
